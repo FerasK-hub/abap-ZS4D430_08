@@ -1,0 +1,8 @@
+@Metadata.layer:#CUSTOMER
+annotate entity Z08CUSTOMERS_R
+    with 
+{
+    @UI.hidden: true
+    City;
+    
+}

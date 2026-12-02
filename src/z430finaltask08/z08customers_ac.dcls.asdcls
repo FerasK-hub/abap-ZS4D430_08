@@ -1,0 +1,12 @@
+@EndUserText.label: 'Z08CUSTOMERS_AC'
+@MappingRole: true
+define role Z08CUSTOMERS_AC {
+ 
+ grant select on Z08CUSTOMERS_R
+    where Postcode = '28195';
+
+  grant select on Z08CUST_ORDERS_R
+    where _Customer.Postcode = '28195';
+ 
+                        
+}
