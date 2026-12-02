@@ -3,6 +3,7 @@
 {
 "FROM":
 [
+"I_COUNTRY",
 "Z08_R_DEPARTMENT",
 "Z08_R_EMPLOYEE"
 ],

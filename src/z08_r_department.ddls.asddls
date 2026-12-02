@@ -29,6 +29,7 @@ define view entity Z08_R_Department
         local_last_changed_at as LocalLastChangedAt,
         last_changed_at       as LastChangedAt,
 
+
         _Employee,
         _Head,
         _Assistant
