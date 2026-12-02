@@ -6,7 +6,7 @@ define view entity Z_R_ZEXAM08_ACMAT
   as select from zexam08_acmat
 {
   key factory_warehouse,
-  key unit_meas,
+       unit_meas,
 
   @Semantics.quantity.unitOfMeasure: 'unit_meas'
   sum( quant_warehouse ) as Lagerbelegung
